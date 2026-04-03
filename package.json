@@ -1,0 +1,20 @@
+{
+  "name": "solofinder",
+  "version": "1.0.0",
+  "description": "AI Co-Founder Plugin — Turn Claude into your technical co-founder for one-person companies",
+  "type": "module",
+  "license": "MIT",
+  "author": "SoloFinder Team",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/solofinder/solofinder"
+  },
+  "keywords": [
+    "claude-code",
+    "ai-cofounder",
+    "solo-founder",
+    "one-person-company",
+    "non-technical",
+    "startup"
+  ]
+}

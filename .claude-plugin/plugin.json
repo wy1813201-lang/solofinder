@@ -1,0 +1,24 @@
+{
+  "name": "solofinder",
+  "version": "1.0.0",
+  "description": "Turn Claude into your technical co-founder. A one-person company operating system for non-technical founders.",
+  "author": "SoloFinder Team",
+  "license": "MIT",
+  "keywords": [
+    "solo-founder",
+    "one-person-company",
+    "non-technical",
+    "ai-cofounder",
+    "startup",
+    "business"
+  ],
+  "homepage": "https://github.com/solofinder/solofinder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/solofinder/solofinder"
+  },
+  "engines": {
+    "claude-code": ">=1.0.0"
+  },
+  "defaultEnabled": true
+}

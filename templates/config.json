@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "owner": {
+    "tech_level": "{{TECH_LEVEL}}",
+    "language": "zh-CN",
+    "industry": "{{INDUSTRY}}"
+  },
+  "instruction_budget": {
+    "per_file_chars": 4000,
+    "total_chars": 12000
+  },
+  "workflow": {
+    "loop": "discuss → plan → execute → verify",
+    "auto_advance": false,
+    "max_tasks_per_plan": 3
+  },
+  "context_management": {
+    "warning_at_pct": 35,
+    "critical_at_pct": 25,
+    "compact_preserve_recent": 4
+  },
+  "gates": {
+    "confirm_direction": true,
+    "confirm_plan": true,
+    "confirm_spend": true,
+    "confirm_launch": true,
+    "confirm_pricing": true,
+    "confirm_public_content": true,
+    "confirm_phase_transition": true
+  },
+  "safety": {
+    "always_confirm_destructive": true,
+    "never_hardcode_secrets": true,
+    "max_monthly_llm_spend_rmb": {{BUDGET_NUM}}
+  }
+}

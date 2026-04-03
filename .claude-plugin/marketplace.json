@@ -1,0 +1,10 @@
+{
+  "name": "solofinder",
+  "displayName": "SoloFinder — AI Co-Founder for One-Person Companies",
+  "description": "Turns Claude into a full technical co-founder: market research, product development, content marketing, financial tracking, and browser automation. Designed for non-technical founders who want to build and ship AI products.",
+  "category": "productivity",
+  "tags": ["startup", "solo-founder", "non-technical", "business", "ai-tools"],
+  "icon": "rocket",
+  "screenshots": [],
+  "featured": false
+}
